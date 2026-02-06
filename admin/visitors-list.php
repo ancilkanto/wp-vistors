@@ -44,9 +44,9 @@ class Visitors_Table extends WP_List_Table {
 	 */
 	public function get_columns() {
 		return array(
-			'ip_address' => __( 'IP Address', 'wp-vistors' ),
-			'user_agent' => __( 'User Agent', 'wp-vistors' ),
-			'created_at' => __( 'Created At', 'wp-vistors' ),
+			'ip_address' => __( 'IP Address', 'wp-visitors' ),
+			'user_agent' => __( 'User Agent', 'wp-visitors' ),
+			'created_at' => __( 'Created At', 'wp-visitors' ),
 		);
 	}
 
@@ -75,7 +75,7 @@ class Visitors_Table extends WP_List_Table {
 	 * Message to be displayed when there are no items
 	 */
 	public function no_items() {
-		_e( 'No visitors found.', 'wp-vistors' );
+		_e( 'No visitors found.', 'wp-visitors' );
 	}
 
 	/**
@@ -237,8 +237,8 @@ class WP_Visitors_List_Table {
 	 */
 	public function add_menu_page() {
 		$hook = add_menu_page(
-			__( 'Visitors', 'wp-vistors' ),
-			__( 'Visitors', 'wp-vistors' ),
+			__( 'Visitors', 'wp-visitors' ),
+			__( 'Visitors', 'wp-visitors' ),
 			'manage_options',
 			'wp-visitors',
 			array( $this, 'list_visitors' ),
@@ -255,7 +255,7 @@ class WP_Visitors_List_Table {
 	public function add_screen_options() {
 		$option = 'per_page';
 		$args   = array(
-			'label'   => __( 'Number of items per page:', 'wp-vistors' ),
+			'label'   => __( 'Number of items per page:', 'wp-visitors' ),
 			'default' => 20,
 			'option'  => 'visitors_per_page',
 		);
@@ -290,16 +290,16 @@ class WP_Visitors_List_Table {
 
 			<?php if(isset($_REQUEST['s']) && !empty($_REQUEST['s']) && $_REQUEST['page'] === 'wp-visitors'): ?>
 				<div class="wp-visitors-search-keyword">
-					<h2><?php echo __( 'Searched for IP Address: ', 'wp-vistors' ) . esc_html( $_REQUEST['s'] ); ?></h2>
+					<h2><?php echo __( 'Searched for IP Address: ', 'wp-visitors' ) . esc_html( $_REQUEST['s'] ); ?></h2>
 					<a href="<?php echo admin_url('admin.php?page=wp-visitors'); ?>" class=" wp-visitors-search-keyword-clear">
-						<?php echo __( 'Back', 'wp-vistors' ); ?>
+						<?php echo __( 'Back', 'wp-visitors' ); ?>
 					</a>
 				</div>
 			<?php endif; ?>
 			<form method="get">
 				<input type="hidden" name="page" value="<?php echo esc_attr( $_REQUEST['page'] ); ?>" />
 				<?php
-				$this->table->search_box( __( 'Search Visitors', 'wp-vistors' ), 'visitor-search-input' );
+				$this->table->search_box( __( 'Search Visitors', 'wp-visitors' ), 'visitor-search-input' );
 				$this->table->display();
 				?>
 			</form>

@@ -1,14 +1,14 @@
 <?php
 /**
- * Plugin Name: WP Vistors
+ * Plugin Name: WP Visitors
  * Description: A plugin to track website visitors.
  * Version: 1.0.0
- * Plugin URI: https://github.com/ancilkanto/wp-vistors
+ * Plugin URI: https://github.com/ancilkanto/wp-visitors
  * Author: Ancil K Anto
  * Author URI: https://github.com/ancilkanto
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain: wp-vistors
+ * Text Domain: wp-visitors
  * Domain Path: /languages
  */
 
